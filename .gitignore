@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Vendor
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
